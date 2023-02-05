@@ -1,6 +1,7 @@
 Increase the versionCode with the following steps:
 
 1. Increase the versionCode so that the new version can uploaded to the Google Play Store and click pub get and restart your app or run "flutter run" in the android studio Terminal.
+
 Manual on Stackoverflow: https://stackoverflow.com/questions/53570575/flutter-upgrade-the-version-code-for-play-store
 
 For building a signed *.aab file for the Google Play Console following this steps:
